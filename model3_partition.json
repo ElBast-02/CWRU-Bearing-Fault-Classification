@@ -1,0 +1,1283 @@
+{
+  "protocol": "CWRU development only. All 12 o'clock groups held out by condition; remaining groups split by load.",
+  "load_splits_hp": {
+    "train": [
+      0,
+      1
+    ],
+    "validation": [
+      2
+    ],
+    "load_test": [
+      3
+    ]
+  },
+  "summary": {
+    "train": {
+      "Normal": {
+        "recordings": 2,
+        "windows": 88
+      },
+      "Inner Race Fault": {
+        "recordings": 6,
+        "windows": 354
+      },
+      "Ball Fault": {
+        "recordings": 6,
+        "windows": 354
+      },
+      "Outer Race Fault": {
+        "recordings": 10,
+        "windows": 590
+      }
+    },
+    "validation": {
+      "Normal": {
+        "recordings": 1,
+        "windows": 59
+      },
+      "Inner Race Fault": {
+        "recordings": 3,
+        "windows": 177
+      },
+      "Ball Fault": {
+        "recordings": 3,
+        "windows": 177
+      },
+      "Outer Race Fault": {
+        "recordings": 5,
+        "windows": 295
+      }
+    },
+    "load_test": {
+      "Normal": {
+        "recordings": 1,
+        "windows": 59
+      },
+      "Inner Race Fault": {
+        "recordings": 3,
+        "windows": 178
+      },
+      "Ball Fault": {
+        "recordings": 3,
+        "windows": 177
+      },
+      "Outer Race Fault": {
+        "recordings": 5,
+        "windows": 295
+      }
+    },
+    "position_test": {
+      "Normal": {
+        "recordings": 0,
+        "windows": 0
+      },
+      "Inner Race Fault": {
+        "recordings": 0,
+        "windows": 0
+      },
+      "Ball Fault": {
+        "recordings": 0,
+        "windows": 0
+      },
+      "Outer Race Fault": {
+        "recordings": 8,
+        "windows": 472
+      }
+    }
+  },
+  "recordings": [
+    {
+      "file": "97.mat",
+      "split": "train",
+      "load_hp": 0,
+      "label": 0,
+      "class_name": "Normal",
+      "channel": "X097_DE_time",
+      "source_rate_hz": 48000,
+      "raw_samples": 243938,
+      "resampled_samples": 60985,
+      "windows": 29,
+      "discarded_samples": 1593,
+      "signal_sha256": "fdc4cfa19e86507a1abf26e07a60b7d0576faed9d21bbf0df070df3e97623b88",
+      "defect_inches": null,
+      "outer_race_position_clock": null,
+      "file_sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+      "condition": [
+        0,
+        null,
+        null
+      ]
+    },
+    {
+      "file": "98.mat",
+      "split": "train",
+      "load_hp": 1,
+      "label": 0,
+      "class_name": "Normal",
+      "channel": "X098_DE_time",
+      "source_rate_hz": 48000,
+      "raw_samples": 483903,
+      "resampled_samples": 120976,
+      "windows": 59,
+      "discarded_samples": 144,
+      "signal_sha256": "c6849294ba401cf2f6d8126069f67d06ece00273412b555d4ad842638fb42c5d",
+      "defect_inches": null,
+      "outer_race_position_clock": null,
+      "file_sha256": "37e6612c05e65c415dcfa2ab27a3fda648a5863160fa898b884a14743044e045",
+      "condition": [
+        0,
+        null,
+        null
+      ]
+    },
+    {
+      "file": "105.mat",
+      "split": "train",
+      "load_hp": 0,
+      "label": 1,
+      "class_name": "Inner Race Fault",
+      "channel": "X105_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121265,
+      "resampled_samples": 121265,
+      "windows": 59,
+      "discarded_samples": 433,
+      "signal_sha256": "4434354abec348a31f541557ef3bde6f3527cf954e422932f141e101b3b1c4f9",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "f80b0ea04fd06b372a0eaec7c056543ea37e4bb4727a5b173d2a5bacd2aa9cab",
+      "condition": [
+        1,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "106.mat",
+      "split": "train",
+      "load_hp": 1,
+      "label": 1,
+      "class_name": "Inner Race Fault",
+      "channel": "X106_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121991,
+      "resampled_samples": 121991,
+      "windows": 59,
+      "discarded_samples": 1159,
+      "signal_sha256": "d7c55f1efd72d332316204583f4652a7da97980081732aa0d90d60385eb5483b",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "e5cec7cdd138e6cd1deb9ed8634e5aaa9bc1bd7094ddc075bff606580eb6e883",
+      "condition": [
+        1,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "118.mat",
+      "split": "train",
+      "load_hp": 0,
+      "label": 2,
+      "class_name": "Ball Fault",
+      "channel": "X118_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 122571,
+      "resampled_samples": 122571,
+      "windows": 59,
+      "discarded_samples": 1739,
+      "signal_sha256": "6410b1813dcd7a2199322b486bda9951415b73072c7ccd827d8554d8c9abec64",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "b00628f8dd8d1d930af77fa465d1e5cdb385fe259489053f91f3680bda7f640e",
+      "condition": [
+        2,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "119.mat",
+      "split": "train",
+      "load_hp": 1,
+      "label": 2,
+      "class_name": "Ball Fault",
+      "channel": "X119_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121410,
+      "resampled_samples": 121410,
+      "windows": 59,
+      "discarded_samples": 578,
+      "signal_sha256": "241367c5feefbf7a336627cf863186ed28d84e076512ff7236c3e6b55bbc1798",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "bc72d9df7668219e004a0f711232b23ec0aed393eb9bd8f9f5483426f6b51330",
+      "condition": [
+        2,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "130.mat",
+      "split": "train",
+      "load_hp": 0,
+      "label": 3,
+      "class_name": "Outer Race Fault",
+      "channel": "X130_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121991,
+      "resampled_samples": 121991,
+      "windows": 59,
+      "discarded_samples": 1159,
+      "signal_sha256": "9fb9c867e75d007a3e66b5dc55f2f7e8ac13e317bfed204acf6817ecc84e7a7e",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 6,
+      "file_sha256": "35a095307d0971477049b343a1b5981dde465a58fb7f233ad89b035068c1717d",
+      "condition": [
+        3,
+        0.007,
+        6
+      ]
+    },
+    {
+      "file": "131.mat",
+      "split": "train",
+      "load_hp": 1,
+      "label": 3,
+      "class_name": "Outer Race Fault",
+      "channel": "X131_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 122426,
+      "resampled_samples": 122426,
+      "windows": 59,
+      "discarded_samples": 1594,
+      "signal_sha256": "0719e55c5ec504fdd088d95d85a888eb3b259f2cb7bf485936479b6db5cb4f5e",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 6,
+      "file_sha256": "7883f7b83beadc54b2f301767f9145ce07055707182fb0278fdf0a6bb53ce3cb",
+      "condition": [
+        3,
+        0.007,
+        6
+      ]
+    },
+    {
+      "file": "169.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X169_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/169.mat",
+      "signal_sha256": "ea2671109fbb15b46195eea8873c7eef0858d1a652198a4e0bbff9551dd84233",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "train",
+      "file_sha256": "f5448673725c4ea2735fe7d3fe4b16ad82b217eac6b62c4bf351c4549b0a5229",
+      "condition": [
+        1,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "170.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X170_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/170.mat",
+      "signal_sha256": "33da94f4fa5703a33ba688e2f416093b3c460af78f81c3bb7469c1c8063366ae",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "train",
+      "file_sha256": "bcb73a5208b67265468232a2e342f53719850901671d0ee28494f3af97621f46",
+      "condition": [
+        1,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "185.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X185_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/185.mat",
+      "signal_sha256": "ab707cbf47fbc21d3a7cf1fa5854db05e260c9dbffa3a91fa581715513636bf1",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "train",
+      "file_sha256": "5bea2c60f177215ba3ec4ae287faf745d7e14aed1a12efe9e37b27c27044bafc",
+      "condition": [
+        2,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "186.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X186_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/186.mat",
+      "signal_sha256": "ba1a9bdc14695b8c875bb9eb7976d50e410202495e4c5943d1043f75fde5d6d9",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "split": "train",
+      "file_sha256": "1b3b6f3ad38e891feaa8026fe957b34f62f9082785089cc74f6878acdfe88ec5",
+      "condition": [
+        2,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "197.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": 6,
+      "channel": "X197_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/197.mat",
+      "signal_sha256": "68e0fb1c9bb16e4bc0b347a5546d053547ed67095926bd5c5104e1b757d54b8e",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "train",
+      "file_sha256": "fa571b47cd942f9514a920b403fb7c053cd442bb2963a360a96d0f61432f03e9",
+      "condition": [
+        3,
+        0.014,
+        6
+      ]
+    },
+    {
+      "file": "198.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": 6,
+      "channel": "X198_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/198.mat",
+      "signal_sha256": "0bb2257cdfd54763ea685d0c1b7b04d6255bd69f96e3c6272959196c39619461",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "split": "train",
+      "file_sha256": "dbd58e4585ca8f8332c708b15936987ec0990ca701359fd2483dae2719df5b49",
+      "condition": [
+        3,
+        0.014,
+        6
+      ]
+    },
+    {
+      "file": "209.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X209_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/209.mat",
+      "signal_sha256": "ce527dc8f10784f89f8125be2fa9776c83e0713d5920a7e152bd7a391c9cb814",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "file_sha256": "9f723d6d9d2eba714c6dc50f99321dffa73d8b1e4d3605675b2c2251511eff80",
+      "condition": [
+        1,
+        0.021,
+        null
+      ],
+      "split": "train"
+    },
+    {
+      "file": "210.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X210_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/210.mat",
+      "signal_sha256": "c80e691877bd338efb523c7451032fe9e9e2b5784623afb3cd9a4dc091c582f1",
+      "windows": 59,
+      "discarded_samples": 724,
+      "file_sha256": "596692397e77e129a00f7b7a61c4c3ffd6c7a59979b89039e7f70a7431cce1c7",
+      "condition": [
+        1,
+        0.021,
+        null
+      ],
+      "split": "train"
+    },
+    {
+      "file": "222.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X222_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/222.mat",
+      "signal_sha256": "57950bd6db11b4960a732be17befc2943243a754cb5ddf08867877dcf3e198c9",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "fcc0ee740fa123b1f4683f555458891719efb2857afd9fdee63e8fde0ed14469",
+      "condition": [
+        2,
+        0.021,
+        null
+      ],
+      "split": "train"
+    },
+    {
+      "file": "223.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X223_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/223.mat",
+      "signal_sha256": "b2f1e3bd3929731c80bababee7b6722c86f379cddd248ccb244c35580e101742",
+      "windows": 59,
+      "discarded_samples": 869,
+      "file_sha256": "7287410fd2217e3b332c5ab4732a68963be046d7d17bd40efa41cabe6a0514e5",
+      "condition": [
+        2,
+        0.021,
+        null
+      ],
+      "split": "train"
+    },
+    {
+      "file": "234.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 6,
+      "channel": "X234_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/234.mat",
+      "signal_sha256": "44096ae1984c71042d6f8964c57f9216d9f4546f6197f41384b2682a807c9920",
+      "windows": 59,
+      "discarded_samples": 1594,
+      "file_sha256": "ebcbdb96612e8085bbdbf81f0e5e8e8a8d1a693d1ec559c4894f7792771aa9b2",
+      "condition": [
+        3,
+        0.021,
+        6
+      ],
+      "split": "train"
+    },
+    {
+      "file": "235.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 6,
+      "channel": "X235_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/235.mat",
+      "signal_sha256": "40fb6d35747a54cdae26039b38c7626893457a13a0e783e6cbddc1e69a6cdf3b",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "667e4bf1f213f92d10dca71d494ad002d8fd22bfd8004b31a4c71ccf0d764b66",
+      "condition": [
+        3,
+        0.021,
+        6
+      ],
+      "split": "train"
+    },
+    {
+      "file": "246.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 3,
+      "channel": "X246_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/246.mat",
+      "signal_sha256": "9eb7083f9b60d9a3b0ebd58b26d2bf06fb0c4def5fe8980d7b046b74d9189833",
+      "windows": 59,
+      "discarded_samples": 869,
+      "file_sha256": "9e02c5e5785f51cc9a60bf31ccb14e6869ff7d452e4aedefa325aa8a6d9da4e9",
+      "condition": [
+        3,
+        0.021,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "file": "247.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 3,
+      "channel": "X247_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/247.mat",
+      "signal_sha256": "3d9ae72fb8ef11899bc25f9130cbf4cfafe2038e275dc46c005e2cca267bcfac",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "83ed7f952bd0e1c412ca490e1757a36c4f91ffdef75ce359daaeec4a5b0466fa",
+      "condition": [
+        3,
+        0.021,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "file": "144.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 3,
+      "channel": "X144_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/144.mat",
+      "signal_sha256": "bb13d1eff1d05e15a776521033f93cbb59ab4614fb4f240b06fb3fc56c23c52e",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "f1f51d8c3b66e90fcdd8de15be95c2d4d3e9bac018dbba57f3006e930eec6b22",
+      "condition": [
+        3,
+        0.007,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "file": "145.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 3,
+      "channel": "X145_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/145.mat",
+      "signal_sha256": "ceb34deac13542fc889b3c4adcbd72b583233843e3ec6474a07f7df8496650e5",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "file_sha256": "2ea3b3e021ec0024a6b85573035e4ca76856180c875fed7740a2ee7216ad84a2",
+      "condition": [
+        3,
+        0.007,
+        3
+      ],
+      "split": "train"
+    },
+    {
+      "file": "99.mat",
+      "split": "validation",
+      "load_hp": 2,
+      "label": 0,
+      "class_name": "Normal",
+      "channel": "X099_DE_time",
+      "source_rate_hz": 48000,
+      "raw_samples": 485063,
+      "resampled_samples": 121266,
+      "windows": 59,
+      "discarded_samples": 434,
+      "signal_sha256": "1b614451075e81856028668cd708cafb01c048e291e63d1cfc944a8d3e8a3a07",
+      "defect_inches": null,
+      "outer_race_position_clock": null,
+      "file_sha256": "4b97e6b5361f45efb6951dc3b1aebcdb3b89cb69d0f96d6f5c297dd9f45eee75",
+      "condition": [
+        0,
+        null,
+        null
+      ]
+    },
+    {
+      "file": "107.mat",
+      "split": "validation",
+      "load_hp": 2,
+      "label": 1,
+      "class_name": "Inner Race Fault",
+      "channel": "X107_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 122136,
+      "resampled_samples": 122136,
+      "windows": 59,
+      "discarded_samples": 1304,
+      "signal_sha256": "2a4f8eb23b340dfbeec33f91d88101af4e1568879350dc2a05b5196fd603bd4e",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "111ba8996a115684661a13c913bd74d8029a59294492f88aec7b03e175fdd388",
+      "condition": [
+        1,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "120.mat",
+      "split": "validation",
+      "load_hp": 2,
+      "label": 2,
+      "class_name": "Ball Fault",
+      "channel": "X120_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121556,
+      "resampled_samples": 121556,
+      "windows": 59,
+      "discarded_samples": 724,
+      "signal_sha256": "2ca18ea932ea8b0b209d4b1e7d2a31f8d0f57ba80a0d1940ef852c2cc1d8285b",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "e0b7a584c49af52335ff0904a97d4afcf02d045625c582de63a7c85ce10b489c",
+      "condition": [
+        2,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "132.mat",
+      "split": "validation",
+      "load_hp": 2,
+      "label": 3,
+      "class_name": "Outer Race Fault",
+      "channel": "X132_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121410,
+      "resampled_samples": 121410,
+      "windows": 59,
+      "discarded_samples": 578,
+      "signal_sha256": "b2ba154e5de7f921a61c4acf6c167a2ab6cd2d416c156a3c636225ed95102d8c",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 6,
+      "file_sha256": "17a69ed5d2270b42532e678e35bbe2fa04a2cc413cf2bf9e88c7692de8662d18",
+      "condition": [
+        3,
+        0.007,
+        6
+      ]
+    },
+    {
+      "file": "171.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X171_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/171.mat",
+      "signal_sha256": "cd5cfc1f098b041acaaf1540ea0745ba1a14c0385be8556509139387087d825c",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "validation",
+      "file_sha256": "63d0fdc1a68e64610ddfaf56a9c224d6137ab7b5c0d318eea1d542b9e5ffc029",
+      "condition": [
+        1,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "187.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X187_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/187.mat",
+      "signal_sha256": "acad5a77de3d0dd6af30212f6ed14a218ee644b023143203fc7511ae9a671527",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "split": "validation",
+      "file_sha256": "0f1338cce89beb5c8d8e5e154579bc576354e7c7d1617ebd1759662c6f3100b2",
+      "condition": [
+        2,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "199.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": 6,
+      "channel": "X199_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/199.mat",
+      "signal_sha256": "e94e49ef93ba42761c4e91588484beb7a00bc67c9163595269111310b4d43799",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "split": "validation",
+      "file_sha256": "ca4e6407fdb68845a6973da6028477911a62d018580063749fe956441be95cf2",
+      "condition": [
+        3,
+        0.014,
+        6
+      ]
+    },
+    {
+      "file": "211.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X211_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/211.mat",
+      "signal_sha256": "c61aeb5037fc64f6a72820469028e1e944996a1c86fdb8fa8d804a528a994ed6",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "file_sha256": "8296a02ee489c2d16cbd9fc278ca2e29b22475cec70ebe840558c78b6b743dc1",
+      "condition": [
+        1,
+        0.021,
+        null
+      ],
+      "split": "validation"
+    },
+    {
+      "file": "224.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X224_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/224.mat",
+      "signal_sha256": "8ec659ab0bd010884247f50db1a84d7479f03b9af8861832a1d3d48511af6463",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "file_sha256": "8a16894c2ff4d6bcdb9f4c345c0d5f13737b3bd6d15015d6b566c86e7a3ee7b7",
+      "condition": [
+        2,
+        0.021,
+        null
+      ],
+      "split": "validation"
+    },
+    {
+      "file": "236.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 6,
+      "channel": "X236_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/236.mat",
+      "signal_sha256": "9bbb00f71f6c47b70f1e038e69acba3102150c501f2f7ff889ca7f1b05257c80",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "c411d6d9826cba8073430555dc833e05fcbe4c38535f3eb7f03c525ea6797589",
+      "condition": [
+        3,
+        0.021,
+        6
+      ],
+      "split": "validation"
+    },
+    {
+      "file": "248.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 3,
+      "channel": "X248_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/248.mat",
+      "signal_sha256": "ca10917ad8fe8e2d2436a5bf07c257f6b2b296c150f2ccfd2add42b990eaa2e6",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "d3418e8f9884493548bdddb5406f84a4fd0e73ec153b8f3dfd4633525685ff10",
+      "condition": [
+        3,
+        0.021,
+        3
+      ],
+      "split": "validation"
+    },
+    {
+      "file": "146.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 3,
+      "channel": "X146_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/146.mat",
+      "signal_sha256": "8794e4c1bc241268304a4b126d4539fcce3d4ac0b4273eeae38842da4a265f63",
+      "windows": 59,
+      "discarded_samples": 724,
+      "file_sha256": "1be984f637243ce8e0bf801a6a82b0b024abd6d0f71aa9d759330ccc898d7b7b",
+      "condition": [
+        3,
+        0.007,
+        3
+      ],
+      "split": "validation"
+    },
+    {
+      "file": "100.mat",
+      "split": "load_test",
+      "load_hp": 3,
+      "label": 0,
+      "class_name": "Normal",
+      "channel": "X100_DE_time",
+      "source_rate_hz": 48000,
+      "raw_samples": 485643,
+      "resampled_samples": 121411,
+      "windows": 59,
+      "discarded_samples": 579,
+      "signal_sha256": "2c0c89282cc3e846034dee866fdd338247756f8a43d55825244020abd43f80a6",
+      "defect_inches": null,
+      "outer_race_position_clock": null,
+      "file_sha256": "88a5990cb541320e91505a1d72139e1993500ffe6e292a451011667f4138ca78",
+      "condition": [
+        0,
+        null,
+        null
+      ]
+    },
+    {
+      "file": "108.mat",
+      "split": "load_test",
+      "load_hp": 3,
+      "label": 1,
+      "class_name": "Inner Race Fault",
+      "channel": "X108_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 122917,
+      "resampled_samples": 122917,
+      "windows": 60,
+      "discarded_samples": 37,
+      "signal_sha256": "4b2ec269995b9645f3e94e8423d7ccd316c71fc08f2d72db29c2534b93896ceb",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "d415f0e65128bfa0b118c2051c988fb0dc6ce3e4c8aa45fdc5ad1d0967462e7d",
+      "condition": [
+        1,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "121.mat",
+      "split": "load_test",
+      "load_hp": 3,
+      "label": 2,
+      "class_name": "Ball Fault",
+      "channel": "X121_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 121556,
+      "resampled_samples": 121556,
+      "windows": 59,
+      "discarded_samples": 724,
+      "signal_sha256": "bfa929f8a7d7c4e41cd0f340515f3e06ff7eee5e21edca7dc567c82c041cde90",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": null,
+      "file_sha256": "52f686e984ba8e9b04a047a57416271cdb322cee57ee105dce58926a24b966cb",
+      "condition": [
+        2,
+        0.007,
+        null
+      ]
+    },
+    {
+      "file": "133.mat",
+      "split": "load_test",
+      "load_hp": 3,
+      "label": 3,
+      "class_name": "Outer Race Fault",
+      "channel": "X133_DE_time",
+      "source_rate_hz": 12000,
+      "raw_samples": 122571,
+      "resampled_samples": 122571,
+      "windows": 59,
+      "discarded_samples": 1739,
+      "signal_sha256": "92f3b7850473ac2212b00adfe53533882569dca07c5810a9defe9c1a1486d773",
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 6,
+      "file_sha256": "53f076cb0d905cf46bffaee7736abce8224ffed777deed03c0c863d762a90c71",
+      "condition": [
+        3,
+        0.007,
+        6
+      ]
+    },
+    {
+      "file": "172.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X172_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/172.mat",
+      "signal_sha256": "35bc326eb24866c98ee170b7f2fbcdc5c2a15dbff7a9ddd71803b8734965088f",
+      "windows": 59,
+      "discarded_samples": 869,
+      "split": "load_test",
+      "file_sha256": "f75170ceef70d5da475671de0d2e52a0acd9b3883ad422b6deaf2907d888ba24",
+      "condition": [
+        1,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "188.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": null,
+      "channel": "X188_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/188.mat",
+      "signal_sha256": "bded2a5a7616dfd55b5c16a4bfdd585488cbe14d16f1cc7b4a51b2ae01cf980e",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "split": "load_test",
+      "file_sha256": "1981614324d653c2522bea68fd4fd87e337495b117d12596db67abd1e10e7443",
+      "condition": [
+        2,
+        0.014,
+        null
+      ]
+    },
+    {
+      "file": "200.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.014,
+      "outer_race_position_clock": 6,
+      "channel": "X200_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/200.mat",
+      "signal_sha256": "ecaeec139ed21959751aadda706bdd26ab4b07e63b7f768883a818fe99de58b2",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "split": "load_test",
+      "file_sha256": "2526483d2701220a700df8e6c9db0c527641b0887225907f4096610dd7120f4b",
+      "condition": [
+        3,
+        0.014,
+        6
+      ]
+    },
+    {
+      "file": "212.mat",
+      "label": 1,
+      "actual_class": "Inner Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X212_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/212.mat",
+      "signal_sha256": "61045e8113f008aab22ea2c6ee0bc3e04ab8fd5a800ef4aafa2415d67950c60b",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "bfe13761f545a26b217db897a12d27e16fec74306aa86ade8dbdc8ebe587c253",
+      "condition": [
+        1,
+        0.021,
+        null
+      ],
+      "split": "load_test"
+    },
+    {
+      "file": "225.mat",
+      "label": 2,
+      "actual_class": "Ball Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": null,
+      "channel": "X225_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/225.mat",
+      "signal_sha256": "db1f26a8632ebe5f5519a162217287754987ec4b06c82f8a09898baaa0da058e",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "file_sha256": "ece92fa141af03473fdfca80d00d9112472a20340224514e79979c6ddc97a6cf",
+      "condition": [
+        2,
+        0.021,
+        null
+      ],
+      "split": "load_test"
+    },
+    {
+      "file": "237.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 6,
+      "channel": "X237_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/237.mat",
+      "signal_sha256": "a59974d2d2daa74609ae68bdaa38efb045184c14fa2319f1d8841641853dd53e",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "233d1edb2daa963658369119e389e30f02aca551dd7bb028ab33e7ba63edfd20",
+      "condition": [
+        3,
+        0.021,
+        6
+      ],
+      "split": "load_test"
+    },
+    {
+      "file": "249.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 3,
+      "channel": "X249_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/249.mat",
+      "signal_sha256": "2be4bcd22156650b086e3bbf0cb375b915909e42cd84078b47cbe013c399456a",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "file_sha256": "2468c6faf7d93483ffba1f2a10b17820f024d5a34037256e7ee38dfde541e974",
+      "condition": [
+        3,
+        0.021,
+        3
+      ],
+      "split": "load_test"
+    },
+    {
+      "file": "147.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 3,
+      "channel": "X147_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/147.mat",
+      "signal_sha256": "ffe465a50b476de8a33a04dfa21154b7f663a8f14f64fbda11a89d8ccd1d7d98",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "cb8a4440866359a664200b5cf774c567accdbf12a56a4854d137a4638cfe43fb",
+      "condition": [
+        3,
+        0.007,
+        3
+      ],
+      "split": "load_test"
+    },
+    {
+      "file": "258.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 12,
+      "channel": "X258_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/258.mat",
+      "signal_sha256": "b6135110c9564b17afc9c2f45e9fc9acae08bced4b3bbc0032941fdab7212745",
+      "windows": 59,
+      "discarded_samples": 1014,
+      "file_sha256": "0b9c84acca45c3ee6ecbd697eb186a903293809625fda231a18da8c588e34383",
+      "condition": [
+        3,
+        0.021,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "259.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 12,
+      "channel": "X259_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/259.mat",
+      "signal_sha256": "de3e2f1c5b14a46ab211eb398d5e10a25345b078d92404700e3ca857a2fc8b2f",
+      "windows": 59,
+      "discarded_samples": 1594,
+      "file_sha256": "7d9f99e3a85d10d9c9548d09a2990f5dd35dd8a634d2f71ac1192a03ffadf1f2",
+      "condition": [
+        3,
+        0.021,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "260.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 12,
+      "channel": "X260_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/260.mat",
+      "signal_sha256": "80e485045136429ac26ff10e349ea68175aa686cbae58594d524972dda332349",
+      "windows": 59,
+      "discarded_samples": 1884,
+      "file_sha256": "75b92225df9bdc8053809d9732fec4a5eac27e770bb78f9796998f8b7f6a15df",
+      "condition": [
+        3,
+        0.021,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "261.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.021,
+      "outer_race_position_clock": 12,
+      "channel": "X261_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/261.mat",
+      "signal_sha256": "22c951efbdd05811cd7773c12f93e33422a9801cb06945e5ffb2d0e767c6060f",
+      "windows": 59,
+      "discarded_samples": 869,
+      "file_sha256": "d89e31d7ba9f08e183e9acdea10f814a89837e38e6762a7dde4d871a976437a1",
+      "condition": [
+        3,
+        0.021,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "156.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 0,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 12,
+      "channel": "X156_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/156.mat",
+      "signal_sha256": "d7ee9d4fd8f1c5808033290a01bd1c87954bd016d6c04de7a0866de8ff6f2630",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "d6ebef8850c114f136018381f6d3fa1c700073a784fffac72c0c8a3e21a227e3",
+      "condition": [
+        3,
+        0.007,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "158.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 1,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 12,
+      "channel": "X158_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/158.mat",
+      "signal_sha256": "39dc47fe1c40758f4e28cd1c98cf34970c35fc29a2d5325cfe7bdcd6a748b5e6",
+      "windows": 59,
+      "discarded_samples": 1159,
+      "file_sha256": "9ca1d5954e2ab970d3e8e87d069a1a468151f177071b4b7dc6f9ca1acfd0dfcd",
+      "condition": [
+        3,
+        0.007,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "159.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 2,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 12,
+      "channel": "X159_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/159.mat",
+      "signal_sha256": "a4f671a1d7295da980d825161668498941f17066cc32514fd15de3c8fc227f41",
+      "windows": 59,
+      "discarded_samples": 1449,
+      "file_sha256": "a0544e211cda781e06c70a29fbbc34ff871625dd9929917cfb5367b8bc59d236",
+      "condition": [
+        3,
+        0.007,
+        12
+      ],
+      "split": "position_test"
+    },
+    {
+      "file": "160.mat",
+      "label": 3,
+      "actual_class": "Outer Race Fault",
+      "load_hp": 3,
+      "source_rate_hz": 12000,
+      "defect_inches": 0.007,
+      "outer_race_position_clock": 12,
+      "channel": "X160_DE_time",
+      "source_url": "https://engineering.case.edu/sites/default/files/160.mat",
+      "signal_sha256": "fb1422e152276291a6d69a35936862f005827da962b6436827fa9fe051c65568",
+      "windows": 59,
+      "discarded_samples": 1304,
+      "file_sha256": "e3385b0ba00274a35405205622b9513cbd0b2a3e62116d50adf477a1def0e8d2",
+      "condition": [
+        3,
+        0.007,
+        12
+      ],
+      "split": "position_test"
+    }
+  ]
+}
